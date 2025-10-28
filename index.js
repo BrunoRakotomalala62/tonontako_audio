@@ -57,8 +57,7 @@ app.get('/recherche', async (req, res) => {
     
     const jsonResponse = {
       auteur: "Bruno",
-      Reponse: reponseFormatee,
-      details: results
+      Reponse: reponseFormatee
     };
     
     res.json(jsonResponse);
