@@ -52,7 +52,7 @@ app.get('/recherche', async (req, res) => {
     
     // Formatter la réponse selon le format demandé
     const reponseFormatee = results.map((item, idx) => {
-      return `${idx + 1}. ${item.titre} ( ${item.auteur})\n\nmp3 : "${item.mp3}"`;
+      return `${idx + 1}. ${item.titre} ( ${item.auteur})`;
     }).join('\n\n');
     
     const jsonResponse = {
