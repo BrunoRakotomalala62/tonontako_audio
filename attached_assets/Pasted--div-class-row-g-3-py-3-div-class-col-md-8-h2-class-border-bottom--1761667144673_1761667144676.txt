@@ -1,0 +1,74 @@
+<div class="row g-3 py-3">
+    <div class="col-md-8">
+
+
+        <h2 class="border-bottom">
+            Tsy fitiavana, hono ... (<a href="https://vetso.serasera.org/mpanoratra/ny-radontsoa-mamiratra" class="text-decoration-none">Ny Radontsoa Mamiratra</a>)        </h2>
+
+<div>
+                        Nantsain'i Ny Radontsoa Mamiratra                    </div>
+                    <div>
+                        <audio src='https://vetso.serasera.org/tononkalo/henoy/2578.mp3' class='media'
+                            type="audio/mp3" controls="controls" preload="auto"> </audio>
+
+</div>
+                <div class="print my-3 fst-italic">
+            (Nalaina tao amin'ny vetso.serasera.org)
+        </div>
+                    Ireo ngadona mamy foronin’ny foko:<br />
+Niainga fanahy noho ireo masonao;<br />
+Ireo sarisary manjary tsaroako<br />
+raha vao te-hamorona hira vaovao …<br />
+<br />
+Ireo nofinofy miantso ambiroa<br />
+hitoetra ao anatin’ny “fo manantena”;<br />
+Ireo sebisebin’ny tongotro roa <br />
+rehefa handalo any Avaratsena …<br />
+<br />
+Ireo tokony haleviko sy hadinoiko …<br />
+<br />
+Ny Radontsoa Mamiratra<br />
+08/2024                <br />--------<br />
+
+
+
+
+Ajouter une autre route GET/tonony?tononkalo=1 ou 2 ou 3 selon la numérotation dans le route GET/recherche?tononkalo=fitiavana&page=1 
+
+
+Afin d'afficher le Json :
+Auteur:"Ny Radontsoa Mamiratra"
+
+mp3 : "https://vetso.serasera.org/tononkalo/henoy/2578.mp3"
+
+tonony: " Tsy fitiavana, hono ...
+
+Ireo ngadona mamy foronin’ny foko:
+Niainga fanahy noho ireo masonao;
+Ireo sarisary manjary tsaroako
+raha vao te-hamorona hira vaovao …
+
+Ireo nofinofy miantso ambiroa
+hitoetra ao anatin’ny “fo manantena”;
+Ireo sebisebin’ny tongotro roa
+rehefa handalo any Avaratsena …
+
+Ireo anjomara nanaitra Fanahy
+tanatin’ny alina tsinana volana;
+Ireo fiheverana naharendrika ahy:
+Fihetsem-po mbola ts’isy voambolana …
+
+Ireo badabadan’ny tsy nety teraka:
+nitabataba tanatin’ny saiko;
+Ireo fahazavana ‘zay toa naninteraka;
+Ireo naharary, nanindrona ny aiko …
+
+Ireo hirahira, ireo tononkalo …
+Nindramiko hambomba ny redin’ny foko …
+“Eritreritra monja, ary nofy mandalo;
+Tsy mendrika hanimbazimbako ny zoko” …
+Ireo tokony haleviko sy hadinoiko …
+
+Ny Radontsoa Mamiratra
+08/2024 "
+
