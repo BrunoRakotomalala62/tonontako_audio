@@ -1,0 +1,65 @@
+Scraper le site suivant
+
+https://vetso.serasera.org/audio?lohateny=Fitiavana&mpanoratra=
+
+
+ en utilisant son HTML suivant :
+
+
+<div class="border p-2 mb-3">
+            <div class="row">
+                <div class="col-md-8">
+                    1.
+                    <a href="https://vetso.serasera.org/tononkalo/ny-radontsoa-mamiratra/tsy-fitiavana-hono">Tsy fitiavana, hono ...</a>                    (
+                    <a href="https://vetso.serasera.org/mpanoratra/ny-radontsoa-mamiratra">Ny Radontsoa Mamiratra</a>)
+
+                </div>
+<div class="col-md-4">
+                    <audio src='https://vetso.serasera.org/tononkalo/henoy/2578.mp3'
+                        class='media' type="audio/mp3" controls="controls" preload="none"> </audio>
+
+
+
+<div class="row">
+                <div class="col-md-8">
+                    2.
+                    <a href="https://vetso.serasera.org/tononkalo/ratsifa-nandrianina-yvette-dit-ratsifa/io-fitiavana-io">Io Fitiavana io</a>                    (
+                    <a href="https://vetso.serasera.org/mpanoratra/ratsifa-nandrianina-yvette-dit-ratsifa">RATSIFA NANDRIANINA YVETTE dit RATSIFA</a>)
+
+                </div>
+
+<div class="col-md-4">
+                    <audio src='https://vetso.serasera.org/tononkalo/henoy/2574.mp3'
+                        class='media' type="audio/mp3" controls="controls" preload="none"> </audio>
+
+
+
+
+Pour la pagination c'est :
+
+https://vetso.serasera.org/audio?lohateny=Fitiavana&mpanoratra=&page=2
+
+
+Et ajouter une route GET/recherche?tononkalo=Fitiavana&page=1 ou 2 ou 3 ect... Mettre par défaut 1
+
+
+Variable : Fitiavana s'y page=variable aussi
+
+
+Voici son Json que j'aimerais à afficher :
+"auteur": Bruno
+"Reponse":
+
+1. Tsy fitiavana, hono ... ( Ny Radontsoa Mamiratra)
+
+mp3 : "https://vetso.serasera.org/tononkalo/henoy/2578.mp3"
+
+2. Io Fitiavana io ( RATSIFA NANDRIANINA YVETTE dit RATSIFA)
+
+mp3 :"https://vetso.serasera.org/tononkalo/henoy/2574.mp3"
+
+
+Ainsi de suite pour les numéros 3 ; 4 ; 5 ect.....
+
+
+En utilisant le code JS et ajouter le fichier index.js et le package.json
