@@ -107,12 +107,17 @@ app.get('/tonony', async (req, res) => {
       const mp3 = audioElement.attr('src');
       
       if (titre && auteur && mp3) {
+        // Vérifier si le lien commence déjà par http
+        const fullLienDetail = lienDetail 
+          ? (lienDetail.startsWith('http') ? lienDetail : `https://vetso.serasera.org${lienDetail}`)
+          : null;
+        
         results.push({
           numero: index + 1,
           titre: titre,
           auteur: auteur,
           mp3: mp3,
-          lienDetail: lienDetail ? `https://vetso.serasera.org${lienDetail}` : null
+          lienDetail: fullLienDetail
         });
       }
     });
